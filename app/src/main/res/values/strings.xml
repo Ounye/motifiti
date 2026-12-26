@@ -1,0 +1,72 @@
+<resources>
+    <string name="app_name">Motifiti</string>
+
+    <!-- Bottom navigation -->
+    <string name="nav_explore">Explore</string>
+    <string name="nav_saved">Saved</string>
+    <string name="nav_checklist">Checklist</string>
+    <string name="nav_more">More</string>
+
+    <!-- Top bar & actions -->
+    <string name="action_back">Back</string>
+    <string name="action_forward">Forward</string>
+    <string name="action_reload">Reload</string>
+    <string name="action_home">Home</string>
+    <string name="action_save">Save listing</string>
+    <string name="action_saved">Saved listing</string>
+    <string name="action_share">Share link</string>
+    <string name="action_more_options">More options</string>
+    <string name="action_open_browser">Open in browser</string>
+    <string name="action_copy_link">Copy link</string>
+    <string name="action_clear_cache">Clear browser cache</string>
+    <string name="action_retry">Try again</string>
+    <string name="action_go_to_site">Open Motifiti</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_reset_checklist">Reset checks</string>
+    <string name="action_add_note">Add item</string>
+    <string name="action_close">Close</string>
+
+    <!-- Offline / Error states -->
+    <string name="offline_title">Unable to reach Motifiti</string>
+    <string name="offline_message">Check your internet connection and tap retry to load live vehicle listings from motifiti.co.ke.</string>
+    <string name="offline_tip">Your saved listings and inspection checklist remain available offline.</string>
+
+    <!-- Saved screen -->
+    <string name="saved_title">Saved Garage</string>
+    <string name="saved_subtitle">Bookmarked cars, dealers, and pages</string>
+    <string name="saved_search_hint">Search saved listings…</string>
+    <string name="saved_empty_title">Your garage is empty</string>
+    <string name="saved_empty_message">Tap the bookmark icon while browsing motifiti.co.ke to save cars, dealers, or searches here for quick access.</string>
+    <string name="saved_clear_all">Clear all</string>
+    <string name="saved_removed_toast">Removed from Saved Garage</string>
+    <string name="saved_added_toast">Saved to your garage</string>
+    <string name="link_copied_toast">Link copied to clipboard</string>
+    <string name="cache_cleared_toast">Browser cache cleared</string>
+    <string name="no_app_for_link">No app available to open this link</string>
+
+    <!-- Checklist screen -->
+    <string name="checklist_title">Buyer\'s Checklist</string>
+    <string name="checklist_subtitle">Inspect before you buy in Kenya</string>
+    <string name="checklist_add_hint">Add custom inspection item…</string>
+    <plurals name="checklist_progress_label">
+        <item quantity="one">%1$d of %2$d check done</item>
+        <item quantity="other">%1$d of %2$d checks done</item>
+    </plurals>
+    <string name="checklist_done_banner">All checks complete — ready to negotiate!</string>
+    <string name="checklist_reset_confirm">Checklist reset</string>
+
+    <!-- More / Hub screen -->
+    <string name="more_title">Motifiti Hub</string>
+    <string name="more_hero_title">Drive Smart Across Kenya</string>
+    <string name="more_hero_subtitle">Browse verified yards, compare listings, and save your favorites straight from motifiti.co.ke.</string>
+    <string name="more_quick_actions">Quick Actions</string>
+    <string name="more_recent_title">Recently Viewed</string>
+    <string name="more_recent_empty">Pages you visit on motifiti.co.ke will appear here.</string>
+    <string name="more_clear_history">Clear history</string>
+    <string name="more_preferences">Preferences</string>
+    <string name="more_dark_theme">Dark theme</string>
+    <string name="more_dark_theme_sub">Use Midnight Garage appearance</string>
+    <string name="more_open_external">Open motifiti.co.ke in browser</string>
+    <string name="more_about_body">A fast mobile companion for browsing motifiti.co.ke with offline bookmarks, viewing history, photo upload support, and a Kenyan car buyer\'s inspection checklist.</string>
+    <string name="more_version_label">Version %1$s</string>
+</resources>

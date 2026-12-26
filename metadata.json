@@ -1,0 +1,6 @@
+{
+  "name": "Motifiti",
+  "description": "Kenya's automotive marketplace app for browsing cars, dealers, saved listings, and buyer checklists on motifiti.co.ke.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
